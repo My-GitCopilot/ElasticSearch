@@ -1,0 +1,1 @@
+Debug workspace: list files to inspect Program.cs for Elasticsearch client initialization.
